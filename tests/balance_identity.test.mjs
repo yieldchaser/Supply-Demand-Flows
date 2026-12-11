@@ -470,18 +470,44 @@ describe('measured trade (eia_flows)', () => {
     assert.ok(checked >= 60);
   });
 
-  it('closes the Table 1 identity in recent months', () => {
-    // EIA's balancing item absorbs the statistical difference, so with
-    // measured trade the identity closes; 0.05 Bcf/d is rounding headroom.
+  it('closes the Table 1 identity in provisional months and nets out annually in finalized years', () => {
+    // Provisional NGM months keep peak-shaving LNG storage inside the balancing
+    // item, so with measured trade the identity closes within 0.05 Bcf/d rounding.
+    // Once EIA Natural Gas Annual finalizes a calendar year (usually each Dec),
+    // peak-shaving LNG storage leaves vg4 while eia_supply carries underground
+    // storage only — leaving a seasonal winter/summer swing that nets to ~0/yr.
     const closed = model.series
       .map((m) => ({ m, c: measuredClosure(m, flows.get(monthKeyOf(m.period))) }))
       .filter(({ c }) => c);
     assert.ok(closed.length >= 60);
-    for (const { m, c } of closed.slice(-12)) {
+    const latestYear = closed[closed.length - 1].m.period.getFullYear();
+    const provisional = closed.filter(({ m }) => m.period.getFullYear() === latestYear);
+    assert.ok(provisional.length >= 1, `no closed months in ${latestYear}`);
+    for (const { m, c } of provisional) {
       assert.ok(Math.abs(c.statDiffBcf / m.days) < 0.05,
         `${monthKeyOf(m.period)} statistical difference ${(c.statDiffBcf / m.days).toFixed(3)} Bcf/d`);
       // Measured and solved net exports are then the same number.
       assert.ok(Math.abs(c.netExportsBcf - m.imbalanceBcf) < 0.05 * m.days);
+    }
+
+    // Prior finalized complete calendar years must still net near zero annually
+    // and never exhibit a storage-sign-error ~30 Bcf/d swing.
+    const byYear = new Map();
+    for (const item of closed) {
+      const y = item.m.period.getFullYear();
+      if (!byYear.has(y)) byYear.set(y, []);
+      byYear.get(y).push(item);
+    }
+    for (const [y, items] of byYear) {
+      if (y === latestYear || items.length < 12) continue;
+      const sumBcf = items.reduce((s, { c }) => s + c.statDiffBcf, 0);
+      const totalDays = items.reduce((s, { m }) => s + m.days, 0);
+      assert.ok(Math.abs(sumBcf / totalDays) < 0.05,
+        `${y} annual net statistical difference ${(sumBcf / totalDays).toFixed(3)} Bcf/d`);
+      for (const { m, c } of items) {
+        assert.ok(Math.abs(c.statDiffBcf / m.days) < 1.0,
+          `${monthKeyOf(m.period)} statistical difference ${(c.statDiffBcf / m.days).toFixed(3)} Bcf/d`);
+      }
     }
   });
 

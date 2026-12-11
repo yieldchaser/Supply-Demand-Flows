@@ -582,7 +582,16 @@ function appendBridge(panelEl, model, lngByMonth, feedgasByMonth = new Map(), fl
   const closures = model.series
     .map((m) => ({ m, c: measuredClosure(m, flowsByMonth.get(monthKeyOf(m.period))) }))
     .filter(({ c }) => c != null);
-  const recent = closures.slice(-12);
+  // Provisional NGM months fold LNG peak-shaving storage into the balancing item,
+  // closing the Table 1 identity within rounding until Natural Gas Annual finalizes
+  // the prior calendar year each December. Walk backwards across the contiguous run.
+  const trailingClosed = [];
+  for (let i = closures.length - 1; i >= 0; i -= 1) {
+    const item = closures[i];
+    if (Math.abs(item.c.statDiffBcf / item.m.days) > 0.05) break;
+    trailingClosed.unshift(item);
+  }
+  const recent = trailingClosed.length ? trailingClosed : closures.slice(-12);
   const maxRecentDiff = recent.length ? Math.max(...recent.map(({ m, c }) => Math.abs(c.statDiffBcf / m.days))) : null;
   const maxAllDiff = closures.length ? Math.max(...closures.map(({ m, c }) => Math.abs(c.statDiffBcf / m.days))) : null;
   // Seasonal shape of the earlier residual: winter vs summer mean, and the
