@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T10:02:34.321906+00:00",
+  "generated_at": "2026-12-12T10:14:42.604200+00:00",
   "overall": "WARN",
   "sources": {
     "gulf_south": {
@@ -81,9 +81,9 @@
         {
           "check": "divergence",
           "severity": "PASS",
-          "message": "no divergence: scraper 'ok' 1h ago and dataset consistent (stale 1d, resolved 2026-12-11, warn 2d / fail 4d)",
+          "message": "no divergence signal: health already reports 'warn' — plain stagnation covers the outage",
           "details": {
-            "stale_days": 1
+            "status": "warn"
           }
         }
       ],
@@ -263,7 +263,7 @@
         {
           "check": "divergence",
           "severity": "PASS",
-          "message": "no divergence: scraper 'ok' 6h ago and dataset consistent (stale 0d, resolved 2026-12-12, warn 4d / fail 8d)",
+          "message": "no divergence: scraper 'ok' 7h ago and dataset consistent (stale 0d, resolved 2026-12-12, warn 4d / fail 8d)",
           "details": {
             "stale_days": 0
           }
@@ -356,7 +356,7 @@
           "severity": "SKIPPED",
           "message": "health stamp 3.4d old exceeds recency window 3d — it cannot vouch for today's dataset",
           "details": {
-            "age_days": 3.41
+            "age_days": 3.42
           }
         }
       ],
@@ -427,20 +427,20 @@
         {
           "check": "coverage",
           "severity": "PASS",
-          "message": "series coverage holds: 669→670 distinct series_id (limit 20%)",
+          "message": "series coverage holds: 670→670 distinct series_id (limit 20%)",
           "details": {
-            "before": 669,
+            "before": 670,
             "after": 670
           }
         },
         {
           "check": "shrinkage",
           "severity": "PASS",
-          "message": "history intact: rows 36526→36785 / days 153→154",
+          "message": "history intact: rows 36785→36785 / days 154→154",
           "details": {
-            "rows_before": 36526,
+            "rows_before": 36785,
             "rows_after": 36785,
-            "days_before": 153,
+            "days_before": 154,
             "days_after": 154
           }
         },
@@ -629,7 +629,7 @@
         {
           "check": "divergence",
           "severity": "PASS",
-          "message": "no divergence: scraper 'ok' 155h ago and dataset consistent (stale 73d, resolved 2026-09-30, warn 105d / fail 135d)",
+          "message": "no divergence: scraper 'ok' 156h ago and dataset consistent (stale 73d, resolved 2026-09-30, warn 105d / fail 135d)",
           "details": {
             "stale_days": 73
           }
@@ -1113,11 +1113,11 @@
         {
           "check": "shrinkage",
           "severity": "PASS",
-          "message": "history intact: rows 26172→26268 / days 711→712",
+          "message": "history intact: rows 26268→26268 / days 712→712",
           "details": {
-            "rows_before": 26172,
+            "rows_before": 26268,
             "rows_after": 26268,
-            "days_before": 711,
+            "days_before": 712,
             "days_after": 712
           }
         },
