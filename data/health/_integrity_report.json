@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T22:41:30.710499+00:00",
+  "generated_at": "2026-12-18T22:58:54.262135+00:00",
   "overall": "WARN",
   "sources": {
     "gulf_south": {
@@ -81,9 +81,9 @@
         {
           "check": "divergence",
           "severity": "PASS",
-          "message": "no divergence: scraper 'ok' 1h ago and dataset consistent (stale 0d, resolved 2026-12-18, warn 2d / fail 4d)",
+          "message": "no divergence signal: health already reports 'warn' — plain stagnation covers the outage",
           "details": {
-            "stale_days": 0
+            "status": "warn"
           }
         }
       ],
@@ -427,20 +427,20 @@
         {
           "check": "coverage",
           "severity": "PASS",
-          "message": "series coverage holds: 670→671 distinct series_id (limit 20%)",
+          "message": "series coverage holds: 671→671 distinct series_id (limit 20%)",
           "details": {
-            "before": 670,
+            "before": 671,
             "after": 671
           }
         },
         {
           "check": "shrinkage",
           "severity": "PASS",
-          "message": "history intact: rows 36785→37043 / days 154→155",
+          "message": "history intact: rows 37043→37043 / days 155→155",
           "details": {
-            "rows_before": 36785,
+            "rows_before": 37043,
             "rows_after": 37043,
-            "days_before": 154,
+            "days_before": 155,
             "days_after": 155
           }
         },
@@ -1016,9 +1016,9 @@
         {
           "check": "shrinkage",
           "severity": "PASS",
-          "message": "history intact: rows 123568→123586 / days 2102→2102",
+          "message": "history intact: rows 123586→123586 / days 2102→2102",
           "details": {
-            "rows_before": 123568,
+            "rows_before": 123586,
             "rows_after": 123586,
             "days_before": 2102,
             "days_after": 2102
@@ -1027,7 +1027,7 @@
         {
           "check": "divergence",
           "severity": "PASS",
-          "message": "no divergence: scraper 'ok' 0h ago and dataset consistent (stale 0d, resolved 2026-12-18, warn 2d / fail 4d)",
+          "message": "no divergence: scraper 'ok' 1h ago and dataset consistent (stale 0d, resolved 2026-12-18, warn 2d / fail 4d)",
           "details": {
             "stale_days": 0
           }
@@ -1113,9 +1113,9 @@
         {
           "check": "shrinkage",
           "severity": "PASS",
-          "message": "history intact: rows 26988→27012 / days 718→718",
+          "message": "history intact: rows 27012→27012 / days 718→718",
           "details": {
-            "rows_before": 26988,
+            "rows_before": 27012,
             "rows_after": 27012,
             "days_before": 718,
             "days_after": 718
@@ -1124,7 +1124,7 @@
         {
           "check": "divergence",
           "severity": "PASS",
-          "message": "no divergence: scraper 'ok' 0h ago and dataset consistent (stale 0d, resolved 2026-12-18, warn 2d / fail 4d)",
+          "message": "no divergence: scraper 'ok' 1h ago and dataset consistent (stale 0d, resolved 2026-12-18, warn 2d / fail 4d)",
           "details": {
             "stale_days": 0
           }
@@ -1322,7 +1322,7 @@
         {
           "check": "divergence",
           "severity": "PASS",
-          "message": "no divergence: scraper 'ok' 2h ago and dataset consistent (stale 0d, resolved 2026-12-18, warn 2d / fail 4d)",
+          "message": "no divergence: scraper 'ok' 3h ago and dataset consistent (stale 0d, resolved 2026-12-18, warn 2d / fail 4d)",
           "details": {
             "stale_days": 0
           }
@@ -1429,7 +1429,7 @@
         {
           "check": "divergence",
           "severity": "PASS",
-          "message": "no divergence: scraper 'ok' 0h ago and dataset consistent (stale -1d, resolved 2026-12-19, warn 2d / fail 4d)",
+          "message": "no divergence: scraper 'ok' 1h ago and dataset consistent (stale -1d, resolved 2026-12-19, warn 2d / fail 4d)",
           "details": {
             "stale_days": -1
           }
