@@ -1,19 +1,17 @@
 {
   "source": "quorum",
-  "status": "ok",
-  "timestamp_utc": "2026-12-19T01:38:04Z",
-  "error": null,
+  "status": "failed",
+  "timestamp_utc": "2026-12-19T05:44:45Z",
+  "error": "gator: HttpClientError: HTTP failure for https://web-prd.myquorumcloud.com/VGPPB1IPWS/OpAvailPosting/ExportToCSV?CycleId=&GasDay=2026-12-19&LocId=&TspNo=2: HTTP 500 (status=500, attempts=4, elapsed=78.39s); transcameron: HttpClientError: HTTP failure for https://web-prd.myquorumcloud.com/VGPPB1IPWS/OpAvailPosting/ExportToCSV?CycleId=&GasDay=2026-12-19&LocId=&TspNo=10: HTTP 500 (status=500, attempts=4, elapsed=77.86s)",
   "metadata": {
-    "gas_day": "2026-12-19",
-    "processed_count": 2,
+    "gas_day": null,
+    "processed_count": 0,
     "skipped_count": 0,
-    "rows": 9,
-    "cycles": [
-      "timely"
-    ],
+    "rows": 0,
+    "cycles": [],
     "tenants": {
-      "gator": "ok",
-      "transcameron": "ok"
+      "gator": "failed",
+      "transcameron": "failed"
     }
   }
 }
