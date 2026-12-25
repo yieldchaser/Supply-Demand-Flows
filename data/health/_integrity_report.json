@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T23:22:27.886230+00:00",
+  "generated_at": "2026-12-25T23:30:47.437806+00:00",
   "overall": "WARN",
   "sources": {
     "gulf_south": {
@@ -8,18 +8,18 @@
         {
           "check": "schema",
           "severity": "PASS",
-          "message": "schema ok: 945769 rows, all 8 canonical columns, value numeric, periods parseable, units all 'Dth/d'",
+          "message": "schema ok: 947260 rows, all 8 canonical columns, value numeric, periods parseable, units all 'Dth/d'",
           "details": {
-            "rows": 945769
+            "rows": 947260
           }
         },
         {
           "check": "value_sanity",
           "severity": "PASS",
-          "message": "value sanity ok: 945769 row(s) scanned, 640 within 1 band(s), 0 breaches",
+          "message": "value sanity ok: 947260 row(s) scanned, 641 within 1 band(s), 0 breaches",
           "details": {
-            "rows": 945769,
-            "banded_scanned": 640
+            "rows": 947260,
+            "banded_scanned": 641
           }
         },
         {
@@ -31,9 +31,9 @@
         {
           "check": "collision",
           "severity": "PASS",
-          "message": "no collisions: 945,769 distinct (series_id, period) keys, each from 1 row",
+          "message": "no collisions: 947,260 distinct (series_id, period) keys, each from 1 row",
           "details": {
-            "keys": 945769
+            "keys": 947260
           }
         },
         {
@@ -70,10 +70,10 @@
         {
           "check": "shrinkage",
           "severity": "PASS",
-          "message": "history intact: rows 945769→945769 / days 215→215",
+          "message": "history intact: rows 945769→947260 / days 215→215",
           "details": {
             "rows_before": 945769,
-            "rows_after": 945769,
+            "rows_after": 947260,
             "days_before": 215,
             "days_after": 215
           }
@@ -81,14 +81,14 @@
         {
           "check": "divergence",
           "severity": "PASS",
-          "message": "no divergence: scraper 'ok' 1h ago and dataset consistent (stale 0d, resolved 2026-12-25, warn 2d / fail 4d)",
+          "message": "no divergence: scraper 'ok' 0h ago and dataset consistent (stale 0d, resolved 2026-12-25, warn 2d / fail 4d)",
           "details": {
             "stale_days": 0
           }
         }
       ],
       "stats": {
-        "rows": 945769,
+        "rows": 947260,
         "days": 215,
         "latest": "2026-12-25"
       }
@@ -356,7 +356,7 @@
           "severity": "SKIPPED",
           "message": "health stamp 3.1d old exceeds recency window 3d — it cannot vouch for today's dataset",
           "details": {
-            "age_days": 3.14
+            "age_days": 3.15
           }
         }
       ],
@@ -427,20 +427,20 @@
         {
           "check": "coverage",
           "severity": "PASS",
-          "message": "series coverage holds: 671→1047 distinct series_id (limit 20%)",
+          "message": "series coverage holds: 1047→1047 distinct series_id (limit 20%)",
           "details": {
-            "before": 671,
+            "before": 1047,
             "after": 1047
           }
         },
         {
           "check": "shrinkage",
           "severity": "PASS",
-          "message": "history intact: rows 37043→62317 / days 155→156",
+          "message": "history intact: rows 62317→62317 / days 156→156",
           "details": {
-            "rows_before": 37043,
+            "rows_before": 62317,
             "rows_after": 62317,
-            "days_before": 155,
+            "days_before": 156,
             "days_after": 156
           }
         },
@@ -1016,9 +1016,9 @@
         {
           "check": "shrinkage",
           "severity": "PASS",
-          "message": "history intact: rows 123946→123964 / days 2109→2109",
+          "message": "history intact: rows 123964→123964 / days 2109→2109",
           "details": {
-            "rows_before": 123946,
+            "rows_before": 123964,
             "rows_after": 123964,
             "days_before": 2109,
             "days_after": 2109
@@ -1113,9 +1113,9 @@
         {
           "check": "shrinkage",
           "severity": "PASS",
-          "message": "history intact: rows 27828→27852 / days 725→725",
+          "message": "history intact: rows 27852→27852 / days 725→725",
           "details": {
-            "rows_before": 27828,
+            "rows_before": 27852,
             "rows_after": 27852,
             "days_before": 725,
             "days_after": 725
