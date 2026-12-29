@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T20:41:48.828726+00:00",
+  "generated_at": "2026-12-29T22:48:51.075430+00:00",
   "overall": "WARN",
   "sources": {
     "gulf_south": {
@@ -8,18 +8,18 @@
         {
           "check": "schema",
           "severity": "PASS",
-          "message": "schema ok: 962170 rows, all 8 canonical columns, value numeric, periods parseable, units all 'Dth/d'",
+          "message": "schema ok: 963661 rows, all 8 canonical columns, value numeric, periods parseable, units all 'Dth/d'",
           "details": {
-            "rows": 962170
+            "rows": 963661
           }
         },
         {
           "check": "value_sanity",
           "severity": "PASS",
-          "message": "value sanity ok: 962170 row(s) scanned, 651 within 1 band(s), 0 breaches",
+          "message": "value sanity ok: 963661 row(s) scanned, 652 within 1 band(s), 0 breaches",
           "details": {
-            "rows": 962170,
-            "banded_scanned": 651
+            "rows": 963661,
+            "banded_scanned": 652
           }
         },
         {
@@ -31,25 +31,25 @@
         {
           "check": "collision",
           "severity": "PASS",
-          "message": "no collisions: 962,170 distinct (series_id, period) keys, each from 1 row",
+          "message": "no collisions: 963,661 distinct (series_id, period) keys, each from 1 row",
           "details": {
-            "keys": 962170
+            "keys": 963661
           }
         },
         {
           "check": "stagnation",
           "severity": "PASS",
-          "message": "dataset fresh: newest period 2026-12-28 is 1d old (warn 2d / fail 4d)",
+          "message": "dataset fresh: newest period 2026-12-29 is 0d old (warn 2d / fail 4d)",
           "details": {
-            "stale_days": 1
+            "stale_days": 0
           }
         },
         {
           "check": "gaps",
           "severity": "PASS",
-          "message": "calendar complete: 218 consecutive day(s) 2026-05-25..2026-12-28",
+          "message": "calendar complete: 219 consecutive day(s) 2026-05-25..2026-12-29",
           "details": {
-            "days": 218
+            "days": 219
           }
         },
         {
@@ -70,27 +70,27 @@
         {
           "check": "shrinkage",
           "severity": "PASS",
-          "message": "history intact: rows 962170→962170 / days 218→218",
+          "message": "history intact: rows 962170→963661 / days 218→219",
           "details": {
             "rows_before": 962170,
-            "rows_after": 962170,
+            "rows_after": 963661,
             "days_before": 218,
-            "days_after": 218
+            "days_after": 219
           }
         },
         {
           "check": "divergence",
           "severity": "PASS",
-          "message": "no divergence signal: health already reports 'warn' — plain stagnation covers the outage",
+          "message": "no divergence: scraper 'ok' 0h ago and dataset consistent (stale 0d, resolved 2026-12-29, warn 2d / fail 4d)",
           "details": {
-            "status": "warn"
+            "stale_days": 0
           }
         }
       ],
       "stats": {
-        "rows": 962170,
-        "days": 218,
-        "latest": "2026-12-28"
+        "rows": 963661,
+        "days": 219,
+        "latest": "2026-12-29"
       }
     },
     "gie_agsi": {
@@ -172,7 +172,7 @@
         {
           "check": "divergence",
           "severity": "PASS",
-          "message": "no divergence: scraper 'ok' 4h ago and dataset consistent (stale 2d, resolved 2026-12-27, warn 3d / fail 6d)",
+          "message": "no divergence: scraper 'ok' 6h ago and dataset consistent (stale 2d, resolved 2026-12-27, warn 3d / fail 6d)",
           "details": {
             "stale_days": 2
           }
@@ -252,18 +252,18 @@
         {
           "check": "shrinkage",
           "severity": "PASS",
-          "message": "history intact: rows 46467→46489 / days 2188→2189",
+          "message": "history intact: rows 46489→46489 / days 2189→2189",
           "details": {
-            "rows_before": 46467,
+            "rows_before": 46489,
             "rows_after": 46489,
-            "days_before": 2188,
+            "days_before": 2189,
             "days_after": 2189
           }
         },
         {
           "check": "divergence",
           "severity": "PASS",
-          "message": "no divergence: scraper 'ok' 2h ago and dataset consistent (stale 0d, resolved 2026-12-29, warn 4d / fail 8d)",
+          "message": "no divergence: scraper 'ok' 5h ago and dataset consistent (stale 0d, resolved 2026-12-29, warn 4d / fail 8d)",
           "details": {
             "stale_days": 0
           }
@@ -353,10 +353,10 @@
         },
         {
           "check": "divergence",
-          "severity": "SKIPPED",
-          "message": "health stamp 7.0d old exceeds recency window 3d — it cannot vouch for today's dataset",
+          "severity": "PASS",
+          "message": "no divergence: scraper 'ok' 2h ago and dataset consistent (stale 58d, resolved 2026-11-01, warn 100d / fail 160d)",
           "details": {
-            "age_days": 7.03
+            "stale_days": 58
           }
         }
       ],
@@ -447,7 +447,7 @@
         {
           "check": "divergence",
           "severity": "PASS",
-          "message": "no divergence: scraper 'ok' 70h ago and dataset consistent (stale 6d, resolved 2026-12-23, warn 9d / fail 18d)",
+          "message": "no divergence: scraper 'ok' 72h ago and dataset consistent (stale 6d, resolved 2026-12-23, warn 9d / fail 18d)",
           "details": {
             "stale_days": 6
           }
@@ -538,7 +538,7 @@
         {
           "check": "divergence",
           "severity": "PASS",
-          "message": "no divergence: scraper 'ok' 120h ago and dataset consistent (stale 11d, resolved 2026-12-18, warn 9d / fail 18d)",
+          "message": "no divergence: scraper 'ok' 122h ago and dataset consistent (stale 11d, resolved 2026-12-18, warn 9d / fail 18d)",
           "details": {
             "stale_days": 11
           }
@@ -629,7 +629,7 @@
         {
           "check": "divergence",
           "severity": "PASS",
-          "message": "no divergence: scraper 'ok' 574h ago and dataset consistent (stale 90d, resolved 2026-09-30, warn 105d / fail 135d)",
+          "message": "no divergence: scraper 'ok' 576h ago and dataset consistent (stale 90d, resolved 2026-09-30, warn 105d / fail 135d)",
           "details": {
             "stale_days": 90
           }
@@ -720,7 +720,7 @@
         {
           "check": "divergence",
           "severity": "PASS",
-          "message": "no divergence: scraper 'ok' 656h ago and dataset consistent (stale 90d, resolved 2026-09-30, warn 75d / fail 135d)",
+          "message": "no divergence: scraper 'ok' 658h ago and dataset consistent (stale 90d, resolved 2026-09-30, warn 75d / fail 135d)",
           "details": {
             "stale_days": 90
           }
@@ -811,7 +811,7 @@
         {
           "check": "divergence",
           "severity": "PASS",
-          "message": "no divergence: scraper 'ok' 310h ago and dataset consistent (stale 90d, resolved 2026-09-30, warn 105d / fail 135d)",
+          "message": "no divergence: scraper 'ok' 312h ago and dataset consistent (stale 90d, resolved 2026-09-30, warn 105d / fail 135d)",
           "details": {
             "stale_days": 90
           }
@@ -903,9 +903,9 @@
         {
           "check": "shrinkage",
           "severity": "PASS",
-          "message": "history intact: rows 905926→906134 / days 1213→1213",
+          "message": "history intact: rows 906134→906134 / days 1213→1213",
           "details": {
-            "rows_before": 905926,
+            "rows_before": 906134,
             "rows_after": 906134,
             "days_before": 1213,
             "days_after": 1213
@@ -914,7 +914,7 @@
         {
           "check": "divergence",
           "severity": "PASS",
-          "message": "no divergence: scraper 'ok' 0h ago and dataset consistent (stale 0d, resolved 2026-12-29, warn 2d / fail 4d)",
+          "message": "no divergence: scraper 'ok' 2h ago and dataset consistent (stale 0d, resolved 2026-12-29, warn 2d / fail 4d)",
           "details": {
             "stale_days": 0
           }
@@ -1016,9 +1016,9 @@
         {
           "check": "shrinkage",
           "severity": "PASS",
-          "message": "history intact: rows 124162→124180 / days 2113→2113",
+          "message": "history intact: rows 124180→124180 / days 2113→2113",
           "details": {
-            "rows_before": 124162,
+            "rows_before": 124180,
             "rows_after": 124180,
             "days_before": 2113,
             "days_after": 2113
@@ -1027,7 +1027,7 @@
         {
           "check": "divergence",
           "severity": "PASS",
-          "message": "no divergence: scraper 'ok' 0h ago and dataset consistent (stale 0d, resolved 2026-12-29, warn 2d / fail 4d)",
+          "message": "no divergence: scraper 'ok' 2h ago and dataset consistent (stale 0d, resolved 2026-12-29, warn 2d / fail 4d)",
           "details": {
             "stale_days": 0
           }
@@ -1113,9 +1113,9 @@
         {
           "check": "shrinkage",
           "severity": "PASS",
-          "message": "history intact: rows 28284→28308 / days 729→729",
+          "message": "history intact: rows 28308→28308 / days 729→729",
           "details": {
-            "rows_before": 28284,
+            "rows_before": 28308,
             "rows_after": 28308,
             "days_before": 729,
             "days_after": 729
@@ -1124,7 +1124,7 @@
         {
           "check": "divergence",
           "severity": "PASS",
-          "message": "no divergence: scraper 'ok' 9h ago and dataset consistent (stale 0d, resolved 2026-12-29, warn 2d / fail 4d)",
+          "message": "no divergence: scraper 'ok' 11h ago and dataset consistent (stale 0d, resolved 2026-12-29, warn 2d / fail 4d)",
           "details": {
             "stale_days": 0
           }
@@ -1229,9 +1229,9 @@
         {
           "check": "shrinkage",
           "severity": "PASS",
-          "message": "history intact: rows 21498→21561 / days 216→216",
+          "message": "history intact: rows 21561→21561 / days 216→216",
           "details": {
-            "rows_before": 21498,
+            "rows_before": 21561,
             "rows_after": 21561,
             "days_before": 216,
             "days_after": 216
@@ -1240,7 +1240,7 @@
         {
           "check": "divergence",
           "severity": "PASS",
-          "message": "no divergence: scraper 'ok' 8h ago and dataset consistent (stale 0d, resolved 2026-12-29, warn 2d / fail 4d)",
+          "message": "no divergence: scraper 'ok' 10h ago and dataset consistent (stale 0d, resolved 2026-12-29, warn 2d / fail 4d)",
           "details": {
             "stale_days": 0
           }
@@ -1258,18 +1258,18 @@
         {
           "check": "schema",
           "severity": "PASS",
-          "message": "schema ok: 263712 rows, all 8 canonical columns, value numeric, periods parseable, units all 'Dth/d'",
+          "message": "schema ok: 263736 rows, all 8 canonical columns, value numeric, periods parseable, units all 'Dth/d'",
           "details": {
-            "rows": 263712
+            "rows": 263736
           }
         },
         {
           "check": "value_sanity",
           "severity": "PASS",
-          "message": "value sanity ok: 263712 row(s) scanned, 32964 within 1 band(s), 0 breaches",
+          "message": "value sanity ok: 263736 row(s) scanned, 32967 within 1 band(s), 0 breaches",
           "details": {
-            "rows": 263712,
-            "banded_scanned": 32964
+            "rows": 263736,
+            "banded_scanned": 32967
           }
         },
         {
@@ -1281,9 +1281,9 @@
         {
           "check": "collision",
           "severity": "PASS",
-          "message": "no collisions: 263,712 distinct (series_id, period) keys, each from 1 row",
+          "message": "no collisions: 263,736 distinct (series_id, period) keys, each from 1 row",
           "details": {
-            "keys": 263712
+            "keys": 263736
           }
         },
         {
@@ -1320,10 +1320,10 @@
         {
           "check": "shrinkage",
           "severity": "PASS",
-          "message": "history intact: rows 263592→263712 / days 1224→1224",
+          "message": "history intact: rows 263712→263736 / days 1224→1224",
           "details": {
-            "rows_before": 263592,
-            "rows_after": 263712,
+            "rows_before": 263712,
+            "rows_after": 263736,
             "days_before": 1224,
             "days_after": 1224
           }
@@ -1331,14 +1331,14 @@
         {
           "check": "divergence",
           "severity": "PASS",
-          "message": "no divergence: scraper 'ok' 2h ago and dataset consistent (stale 0d, resolved 2026-12-29, warn 2d / fail 4d)",
+          "message": "no divergence: scraper 'ok' 1h ago and dataset consistent (stale 0d, resolved 2026-12-29, warn 2d / fail 4d)",
           "details": {
             "stale_days": 0
           }
         }
       ],
       "stats": {
-        "rows": 263712,
+        "rows": 263736,
         "days": 1224,
         "latest": "2026-12-29"
       }
@@ -1349,18 +1349,18 @@
         {
           "check": "schema",
           "severity": "PASS",
-          "message": "schema ok: 2039 rows, all 8 canonical columns, value numeric, periods parseable, units all 'Dth/d'",
+          "message": "schema ok: 2051 rows, all 8 canonical columns, value numeric, periods parseable, units all 'Dth/d'",
           "details": {
-            "rows": 2039
+            "rows": 2051
           }
         },
         {
           "check": "value_sanity",
           "severity": "PASS",
-          "message": "value sanity ok: 2039 row(s) scanned, 1019 within 3 band(s), 0 breaches",
+          "message": "value sanity ok: 2051 row(s) scanned, 1025 within 3 band(s), 0 breaches",
           "details": {
-            "rows": 2039,
-            "banded_scanned": 1019
+            "rows": 2051,
+            "banded_scanned": 1025
           }
         },
         {
@@ -1372,23 +1372,23 @@
         {
           "check": "collision",
           "severity": "PASS",
-          "message": "no collisions: 2,039 distinct (series_id, period) keys, each from 1 row",
+          "message": "no collisions: 2,051 distinct (series_id, period) keys, each from 1 row",
           "details": {
-            "keys": 2039
+            "keys": 2051
           }
         },
         {
           "check": "stagnation",
           "severity": "PASS",
-          "message": "dataset fresh: newest period 2026-12-29 is 0d old (warn 2d / fail 4d)",
+          "message": "newest period 2026-12-30 sits 1d ahead of now",
           "details": {
-            "stale_days": 0
+            "stale_days": -1
           }
         },
         {
           "check": "gaps",
           "severity": "WARN",
-          "message": "1 missing calendar day(s) between 2026-08-25 and 2026-12-29: 2026-12-12",
+          "message": "1 missing calendar day(s) between 2026-08-25 and 2026-12-30: 2026-12-12",
           "details": {
             "missing_dates": [
               "2026-12-12"
@@ -1427,27 +1427,27 @@
         {
           "check": "shrinkage",
           "severity": "PASS",
-          "message": "history intact: rows 2039→2039 / days 126→126",
+          "message": "history intact: rows 2039→2051 / days 126→127",
           "details": {
             "rows_before": 2039,
-            "rows_after": 2039,
+            "rows_after": 2051,
             "days_before": 126,
-            "days_after": 126
+            "days_after": 127
           }
         },
         {
           "check": "divergence",
           "severity": "PASS",
-          "message": "no divergence: scraper 'ok' 16h ago and dataset consistent (stale 0d, resolved 2026-12-29, warn 2d / fail 4d)",
+          "message": "no divergence: scraper 'ok' 1h ago and dataset consistent (stale -1d, resolved 2026-12-30, warn 2d / fail 4d)",
           "details": {
-            "stale_days": 0
+            "stale_days": -1
           }
         }
       ],
       "stats": {
-        "rows": 2039,
-        "days": 126,
-        "latest": "2026-12-29"
+        "rows": 2051,
+        "days": 127,
+        "latest": "2026-12-30"
       }
     }
   }
