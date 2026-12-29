@@ -1,20 +1,18 @@
 {
   "source": "quorum",
-  "status": "ok",
-  "timestamp_utc": "2026-12-28T22:58:23Z",
-  "error": null,
+  "status": "failed",
+  "timestamp_utc": "2026-12-29T02:05:09Z",
+  "error": "gator: TenantFallbackError: tenant-fallback trap suspected for quorum/gator_express (TspNo=2): expected identity 'Venture' not found in response evidence [body_head='Post Date/Time,TSP,TSP Name,Eff Gas Day/Time,End Eff Gas Day/Time,Cycle Desc,Loc']. Refusing to parse — the portal may have served a different tenant.",
   "metadata": {
-    "gas_day": "2026-12-28",
-    "processed_count": 6,
+    "gas_day": "2026-12-29",
+    "processed_count": 1,
     "skipped_count": 0,
-    "rows": 27,
+    "rows": 4,
     "cycles": [
-      "evening",
-      "id1",
       "timely"
     ],
     "tenants": {
-      "gator": "ok",
+      "gator": "failed",
       "transcameron": "ok"
     }
   }
